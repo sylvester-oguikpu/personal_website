@@ -3,7 +3,7 @@ from django.shortcuts import render
 
 # Create your views here.
 def home_page_view(request):
-    return HttpResponse("<h1>Homepage</h1>")
+    return render(request, "pages/home.html")
 
 def about_page_view(request):
     context = {
